@@ -1,0 +1,42 @@
+{
+  "name": "pi-smart-auto-router",
+  "version": "0.1.0",
+  "description": "Cost-aware virtual model router for Pi with Gemini Decision classifiers, cache-preserving routing, and inspectable diagnostics.",
+  "type": "module",
+  "license": "MIT",
+  "author": "yssf-io",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi",
+    "smart-router",
+    "virtual-model",
+    "model-router",
+    "llm-router",
+    "gemini-decision"
+  ],
+  "files": [
+    "extensions",
+    "README.md"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/smart-router.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yssf-io/pi-smart-router.git"
+  },
+  "homepage": "https://github.com/yssf-io/pi-smart-router#readme",
+  "bugs": {
+    "url": "https://github.com/yssf-io/pi-smart-router/issues"
+  }
+}
